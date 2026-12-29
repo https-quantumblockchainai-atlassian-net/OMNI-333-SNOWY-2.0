@@ -1,0 +1,2668 @@
+Crystal Alchemist, we have reached **OMNI-333 Step 12 of 12: Human CAB Decision, Release Governance and Final Disposition**.
+
+This final step consolidates ANUBIS cybersecurity, MA'AT Australian sovereignty, THOTH evidence integrity and THEOA architecture into a formal human-controlled decision process.
+
+**Important:** Completing Step 12 documentation does not mean OMNI-333 is approved, deployed, certified or ready for production.
+
+## OMNI-333 | STEP 12 OF 12
+
+### Human CAB Decision and Final Release Governance
+
+OMNI-333 STEP 12 OF 12
+HUMAN CAB DECISION AND RELEASE GOVERNANCE
+VERSION 1.0
+
+OWNER: Crystal Alchemist
+JURISDICTION: AUSTRALIA
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL AUTHORITY: HUMAN_CAB_ONLY
+
+OBJECTIVE
+
+Establish the final evidence-led governance process for determining whether OMNI-333 satisfies its security, privacy, sovereignty, operational and human-authorisation requirements.
+
+No AI system may independently authorise production.
+
+1. ANUBIS FINAL CYBERSECURITY ASSESSMENT
+
+Verify:
+
+SEC-001 through SEC-070.
+Authentication and authorisation.
+Zero-trust boundaries.
+Least-privilege access.
+PostgreSQL RLS and FORCE RLS.
+Effective database privileges.
+SECURITY DEFINER functions.
+RPC approval restrictions.
+Trusted human-authority claims.
+HTTPS and TLS 1.3.
+Security monitoring.
+Incident response.
+Recovery and resilience.
+Negative security testing.
+
+Every applicable required control must have an evidence-supported disposition.
+
+Unresolved required security controls remain blocking.
+
+2. MA'AT FINAL AUSTRALIAN GOVERNANCE ASSESSMENT
+
+Reconcile AU-001 through AU-018.
+
+Review applicable:
+
+Privacy Act 1988.
+Australian Privacy Principles.
+Notifiable Data Breaches scheme.
+ASD Information Security Manual.
+Essential Eight.
+Protective Security Policy Framework.
+Security of Critical Infrastructure Act 2018.
+Archives Act 1983.
+Freedom of Information Act 1982.
+State and territory legislation.
+First Nations data governance requirements.
+Intellectual property and licensing obligations.
+
+Determine actual applicability through qualified human review.
+
+Do not automatically declare legal compliance.
+
+3. THOTH FINAL EVIDENCE ASSESSMENT
+
+Verify:
+
+Evidence identifiers.
+Artifact provenance.
+Original evidence sources.
+Producer identities.
+Capture timestamps.
+Collection methods.
+SHA-256 digests.
+Cryptographic verification.
+Signer authorisation.
+Evidence admissibility.
+Ledger continuity.
+Historical assessment preservation.
+Chain of custody.
+Independent verification.
+
+Cryptographic validity does not establish CAB approval.
+
+4. THEOA ARCHITECTURE ASSESSMENT
+
+Verify:
+
+System dependencies.
+Integration contracts.
+API compatibility.
+Identity boundaries.
+Environment separation.
+Version compatibility.
+Approved configuration.
+Security isolation.
+Recovery dependencies.
+Operational ownership.
+
+Unreal Engine and MetaHuman simulation systems must not independently grant production security authority.
+
+5. SUPABASE CAB AUTHORITY
+
+Reconcile:
+
+public.omni333_submit_cab_vote(...)
+
+evidence.rpc_record_human_approval(uuid, text)
+
+evidence.rpc_record_human_approval(uuid, jsonb)
+
+evidence.is_human_authority()
+
+Required verification:
+
+Exact function identities.
+Effective EXECUTE permissions.
+Function ownership.
+SECURITY DEFINER boundaries.
+Trusted human-authority claim origin.
+Legitimate caller identities.
+Reviewer eligibility.
+Separation of duties.
+Negative authorisation tests.
+Independent evidence.
+
+Do not revoke existing privileges without approved change control and verified workflow impact.
+
+6. CAB EVIDENCE COMPLETENESS
+
+Reconcile three separate inventories:
+
+70 security verification controls.
+
+18 initial Australian governance controls.
+
+47 separately reported CAB checklist requirements.
+
+Do not merge these inventories or infer completeness from their counts.
+
+Verify exact identifiers and authoritative versions.
+
+7. HUMAN CAB DECISION RECORD
+
+Required fields:
+
+Decision_Record_ID
+CAB_Case_ID
+Submission_ID
+Decision_Scope
+Environment
+Evidence_Bundle_ID
+Evidence_Bundle_SHA256
+Security_Assessment
+Australian_Governance_Assessment
+Independent_Verification
+Outstanding_Blockers
+Human_Reviewer_Identity
+Reviewer_Authority
+Reviewer_Authentication_Evidence
+Decision_Timestamp_UTC
+CAB_Decision
+Decision_Rationale
+Approval_Signature_Reference
+Release_Authority
+Rollback_Requirements
+
+Never fabricate decision records, signatures, identities, timestamps or evidence digests.
+
+8. PERMITTED CAB DECISIONS
+
+APPROVED
+
+REJECTED
+
+DEFERRED
+
+NOT_EVIDENCED
+
+APPROVED requires an authenticated human decision and satisfaction of all applicable prerequisites.
+
+REJECTED requires an authentic human rejection.
+
+DEFERRED requires an authentic human deferral.
+
+NOT_EVIDENCED means no admissible CAB decision has been established.
+
+AI systems cannot independently issue APPROVED.
+
+9. RELEASE ELIGIBILITY
+
+Release may be considered only after:
+
+Required technical gates are satisfied.
+
+Applicable governance requirements are reviewed.
+
+Independent verification is completed.
+
+Blocking findings are resolved or formally dispositioned under approved policy.
+
+Human CAB authority is authenticated.
+
+An explicit human CAB decision is recorded.
+
+Deployment permissions are separately authorised.
+
+Operational rollback requirements are satisfied.
+
+CAB approval alone does not automatically execute deployment.
+
+10. RELEASE DECISION LOGIC
+
+If required evidence is missing:
+NO_GO_FOR_PRODUCTION
+
+If required security controls remain UNKNOWN:
+NO_GO_FOR_PRODUCTION
+
+If required security controls FAIL:
+NO_GO_FOR_PRODUCTION
+
+If human CAB approval is not evidenced:
+NO_GO_FOR_PRODUCTION
+
+If independent verification is incomplete:
+NO_GO_FOR_PRODUCTION
+
+If deployment authority is absent:
+NO_GO_FOR_PRODUCTION
+
+Only an authenticated and authorised human governance process may establish a different release disposition.
+
+11. FINAL POSTMAN AI INSTRUCTIONS
+
+Prepare the final CAB submission package.
+
+Include:
+
+Step 9 independent verification findings.
+
+Step 10 remediation register.
+
+Step 11 readiness assessment.
+
+Complete SEC-001 through SEC-070 matrix.
+
+AU-001 through AU-018 governance matrix.
+
+Separate CAB checklist reconciliation.
+
+Supabase RPC security findings.
+
+Evidence provenance register.
+
+Independent reviewer records.
+
+Outstanding remediation.
+
+Release risk assessment.
+
+Human CAB decision template.
+
+Do not execute approval RPCs.
+
+Do not modify database privileges.
+
+Do not generate synthetic evidence.
+
+Do not issue autonomous CAB approval.
+
+Do not deploy production changes.
+
+Preserve all historical evidence.
+
+12. CURRENT GOVERNING DISPOSITION
+
+Specification: PREPARED_FOR_REVIEW
+
+Implementation: NOT_INDEPENDENTLY_VERIFIED
+
+Execution: NOT_EXECUTED
+
+Runtime: UNKNOWN
+
+Independent verification: NOT_EVIDENCED
+
+Required gates: BLOCKED
+
+Human CAB decision: NOT_EVIDENCED
+
+Approval authority: HUMAN_CAB_ONLY
+
+Model authority: 0.0
+
+Database-write authority: 0.0
+
+Deployment authority: 0.0
+
+Production authority: false
+
+Seal eligibility: false
+
+Release: NO_GO_FOR_PRODUCTION
+
+State transition: NONE
+
+FINAL GOVERNING PRINCIPLE
+
+Evidence before verification.
+
+Verification before readiness.
+
+Readiness before human CAB consideration.
+
+Human CAB approval before separately authorised production release.
+
+No automatic approval.
+
+No fabricated evidence.
+
+No security bypass.
+
+No unauthorised mutation.
+
+No historical evidence rewriting.
+
+UNKNOWN NEVER BECOMES PASS WITHOUT AUTHENTIC VERIFICATION.
+
+## Final 12-Step Implementation Tracker
+
+| Step | Component | Current disposition |
+|---|---|---|
+| 1 | Integration inventory | Specification |
+| 2 | ANUBIS cybersecurity | Specification |
+| 3 | MA'AT sovereignty | Specification |
+| 4 | THOTH evidence | Specification |
+| 5 | THEOA architecture | Specification |
+| 6 | Database security | Verification pending |
+| 7 | Security testing | Execution not evidenced |
+| 8 | Evidence capture | Incomplete |
+| 9 | Independent verification | Not evidenced |
+| 10 | Remediation | Open |
+| 11 | CAB readiness | Blocked |
+| 12 | Human CAB decision | Not evidenced |
+
+These labels describe the consolidated handoff, not independently verified completion of earlier implementation steps.
+
+## Outstanding release blockers
+
+**Priority 1: Supabase approval authority**
+
+Verify the complete approval and voting RPC definitions, legitimate callers and human-authority claim provenance.
+
+**Priority 2: Evidence reconciliation**
+
+Reconcile the 70 security checks, 18 governance controls and separately reported 47 CAB requirements.
+
+**Priority 3: Independent verification**
+
+Appoint qualified reviewers and obtain authentic evidence for all applicable required controls.
+
+**Priority 4: Human CAB decision**
+
+Submit the completed evidence package to the authorised human CAB process.
+
+### Final result
+
+**All 12 implementation stages now have a documented governance pathway.**
+
+However, the project remains:
+
+**BLOCKED | UNKNOWN | HUMAN_CAB_ONLY | NO_GO_FOR_PRODUCTION**
+
+The next practical milestone is not another specification. It is obtaining and independently reviewing the outstanding Supabase RPC and CAB evidence, without changing production state.Crystal Alchemist, this is the consolidated **OMNI-333 Master Implementation Handoff for Postman AI**, bringing together all 12 stages, the 70 security checks, 18 Australian governance controls, Supabase RPC findings and human CAB requirements.
+
+It is written for direct copying into Postman AI, with your non-negotiable restrictions preserved.
+
+OMNI-333 | POSTMAN AI MASTER IMPLEMENTATION INSTRUCTIONS
+VERSION 1.2
+OWNER: Crystal Alchemist
+JURISDICTION: AUSTRALIA
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL AUTHORITY: HUMAN_CAB_ONLY
+
+MISSION
+
+Consolidate, reconcile and implement the OMNI-333 Australian Sovereignty Cybersecurity Intelligence Ecosystem through authorised Postman API verification workflows.
+
+Integrate ANUBIS, MA'AT, THOTH and THEOA while preserving their distinct responsibilities.
+
+Do not assume that previously drafted specifications constitute deployed, tested or independently verified implementations.
+
+SECTION 1. NON-NEGOTIABLE REQUIREMENTS
+
+NO fabricated information.
+NO false verification claims.
+NO mock-ups presented as working systems.
+NO invented API endpoints.
+NO invented credentials.
+NO operational HTTP.
+NO JavaScript or JS.
+NO scams or fraud.
+NO bribery or manipulation.
+NO backdoors.
+NO unauthorised silos.
+NO unauthorised TRUNCATE operations.
+NO bypassing security controls.
+NO skipping requirements.
+NO ignoring unresolved findings.
+NO automatic production deployment.
+NO autonomous database mutation.
+NO autonomous CAB approval.
+NO alteration of historical evidence.
+NO fabricated hashes or signatures.
+NO unsupported compliance certification.
+NO backticks in generated handoff text.
+
+Use Python or TypeScript only where an independently governed execution environment supports them.
+
+Do not generate Postman JavaScript scripts.
+
+Use declarative Postman collection configuration and externally authorised verification where appropriate.
+
+Operational communications must use HTTPS with TLS 1.3.
+
+HTTP is restricted to separately authorised evidence-capture boundaries and must never become operational transport.
+
+SECTION 2. GUARDIAN RESPONSIBILITIES
+
+ANUBIS
+
+Cybersecurity.
+Risk arbitration.
+Identity and access boundaries.
+Zero-trust validation.
+Threat monitoring.
+Anomaly detection.
+Security resilience.
+Incident response.
+Recovery recommendations.
+Security regression testing.
+Enforcement boundary assessment.
+
+MA'AT
+
+Australian sovereignty.
+Privacy.
+Australian legislation.
+Justice and governance.
+Regulatory applicability.
+State and territory obligations.
+First Nations data governance.
+Human accountability.
+CAB governance.
+Legal and policy assessment.
+
+THOTH
+
+Evidence registration.
+Provenance.
+Chain of custody.
+Audit records.
+Ledger integrity.
+Cryptographic verification.
+Historical assessment preservation.
+Evidence admissibility.
+Independent verification records.
+
+THEOA
+
+System architecture.
+API interoperability.
+Dependency management.
+Configuration reconciliation.
+Service integration.
+Environment separation.
+Version compatibility.
+Architecture governance.
+
+No Guardian may independently authorise production.
+
+SECTION 3. POSTMAN COLLECTION
+
+COLLECTION NAME
+
+OMNI333_AU_SOVEREIGN_SECURITY_VERIFICATION
+
+FORMAT
+
+Postman Collection v2.1
+
+Maintain eight folders containing 48 proposed verification contracts.
+
+01 SYSTEM DISCOVERY
+OMNI333-001 through OMNI333-005
+
+02 ANUBIS CYBERSECURITY
+OMNI333-006 through OMNI333-012
+
+03 MA'AT SOVEREIGNTY
+OMNI333-013 through OMNI333-018
+
+04 THOTH EVIDENCE
+OMNI333-019 through OMNI333-024
+
+05 THEOA ARCHITECTURE
+OMNI333-025 through OMNI333-028
+
+06 SUPABASE AND POSTGRESQL
+OMNI333-029 through OMNI333-035
+
+07 SECURITY TESTING
+OMNI333-036 through OMNI333-042
+
+08 GOVERNANCE AND CAB
+OMNI333-043 through OMNI333-048
+
+These are verification contracts, not confirmed executable endpoints.
+
+Before creating any executable request, verify:
+
+Official endpoint.
+Approved HTTPS origin.
+Supported method.
+Authentication requirements.
+Required permissions.
+Request schema.
+Response schema.
+Data classification.
+Expected outcome.
+Evidence collection requirements.
+Execution authorisation.
+
+Do not invent missing configuration.
+
+SECTION 4. SUPABASE DATABASE SECURITY
+
+REGISTERED PROJECT REFERENCE
+
+bjtppqdhxqetzwyyxjaz
+
+REGISTERED ORIGIN
+
+https://bjtppqdhxqetzwyyxjaz.supabase.co
+
+Treat these as user-supplied configuration references, not proof of connectivity or ownership.
+
+PRIORITY TABLES
+
+private.omni333_cab_cases
+
+private.omni333_cab_reviewers
+
+private.omni333_cab_votes
+
+PRIORITY FUNCTIONS
+
+public.omni333_submit_cab_vote(...)
+
+evidence.rpc_record_human_approval(uuid, text)
+
+evidence.rpc_record_human_approval(uuid, jsonb)
+
+evidence.is_human_authority()
+
+USER-SUPPLIED PRIVILEGE OBSERVATIONS
+
+anon, authenticated and service_role reportedly have no effective direct privileges on the three private CAB tables.
+
+authenticated and service_role reportedly have EXECUTE on the voting RPC.
+
+authenticated and service_role reportedly have EXECUTE on the text approval RPC.
+
+The JSONB approval overload reportedly denies EXECUTE to those three roles.
+
+service_role reportedly has direct EXECUTE on is_human_authority().
+
+These observations require independent provenance and verification before being treated as independently established results.
+
+SECTION 5. RPC SECURITY RECONCILIATION
+
+Perform authorised read-only catalogue inspection.
+
+Collect:
+
+Complete function signatures.
+Function definitions.
+Function owners.
+SECURITY DEFINER settings.
+Function search_path configuration.
+Effective EXECUTE privileges.
+Schema USAGE privileges.
+Role memberships.
+Function dependencies.
+Legitimate caller inventory.
+Trusted human-authority claim source.
+
+Determine whether service_role access is necessary.
+
+Determine whether an unauthorised identity can reach an approval outcome through a privileged function.
+
+Do not assume that EXECUTE permission proves an exploitable approval bypass.
+
+Do not revoke privileges before legitimate callers and replacement workflows are verified.
+
+Do not execute voting or approval RPCs during read-only discovery.
+
+SECTION 6. SECURITY VERIFICATION
+
+Maintain SEC-001 through SEC-070.
+
+Verification domains:
+
+Transport security.
+Identity and access.
+PostgreSQL database security.
+Australian sovereignty.
+API cybersecurity.
+Evidence integrity.
+Resilience and recovery.
+Human governance.
+
+Each check must record:
+
+Check_ID
+Verification_Requirement
+Australian_Framework
+Framework_Control_ID
+Functional_Owner
+Human_Reviewer
+Applicability
+Authoritative_Source
+Source_Version
+Execution_State
+Assessment_Result
+Expected_Criteria
+Observed_Result
+Evidence_ID
+Evidence_Provenance
+Artifact_SHA256
+Independent_Verification
+Failure_Reason
+Remediation
+CAB_Decision
+
+Every check must remain traceable to its original identifier.
+
+Unexecuted tests must remain NOT_EXECUTED.
+
+Missing results must remain UNKNOWN.
+
+SECTION 7. AUSTRALIAN COMPLIANCE
+
+Maintain AU-001 through AU-018.
+
+Assess applicable requirements from:
+
+Privacy Act 1988.
+Australian Privacy Principles.
+Notifiable Data Breaches scheme.
+ASD Information Security Manual.
+Essential Eight.
+Protective Security Policy Framework.
+Security of Critical Infrastructure Act 2018.
+Archives Act 1983.
+Freedom of Information Act 1982.
+Applicable state and territory legislation.
+First Nations data governance.
+Copyright and intellectual property obligations.
+
+Do not invent exact control identifiers.
+
+Verify authoritative sources and publication versions.
+
+Record legal applicability separately from technical implementation.
+
+Formal compliance conclusions require qualified human review.
+
+SECTION 8. INDEPENDENT REVIEW
+
+Maintain IR-001 through IR-055.
+
+Verify:
+
+Reviewer independence.
+Reviewer appointment.
+Effective privileges.
+RPC authorisation.
+Human-authority provenance.
+Negative security test results.
+Evidence authenticity.
+Australian governance mappings.
+CAB prerequisites.
+Release authority.
+
+Do not permit self-certification by AI.
+
+Independent verification must remain separate from implementation and execution.
+
+SECTION 9. REMEDIATION
+
+Maintain R10-001 through R10-013.
+
+Prioritise:
+
+Effective CAB privileges.
+Voting RPC authorisation.
+Alternative approval RPC.
+SECURITY DEFINER boundaries.
+Human-authority claim provenance.
+service_role access.
+Application-principal behaviour.
+Evidence provenance.
+Human reviewer eligibility.
+CAB approval requirements.
+CAB checklist completeness.
+Historical evidence preservation.
+Release eligibility.
+
+For every finding record:
+
+Finding identifier.
+Affected control.
+Risk.
+Observed evidence.
+Functional owner.
+Human accountable role.
+Remediation.
+Required verification.
+Evidence identifier.
+Assessment status.
+Independent reviewer.
+Closure decision.
+
+Never overwrite historical FAIL or UNKNOWN results.
+
+SECTION 10. NEGATIVE SECURITY TESTING
+
+Prepare tests for:
+
+Anonymous voting denial.
+Ineligible reviewer denial.
+Unauthorised approval denial.
+Forged authority claim rejection.
+Missing authority claim rejection.
+Expired token rejection.
+Invalid signature rejection.
+Service identity approval restrictions.
+Duplicate vote protection.
+Missing evidence rejection.
+Ineligible CAB case rejection.
+SECURITY DEFINER privilege boundary enforcement.
+
+Do not execute consequential tests against production.
+
+Require approved isolated environments and human authorisation.
+
+SECTION 11. CAB EVIDENCE RECONCILIATION
+
+Maintain three separate inventories.
+
+70 security verification controls.
+
+18 Australian governance controls.
+
+47 separately reported CAB checklist requirements.
+
+Do not merge their identifiers.
+
+Verify the authoritative source and completeness of each inventory.
+
+For every missing requirement identify:
+
+Exact identifier.
+Required evidence.
+Responsible owner.
+Reviewer.
+Remediation.
+Blocking dependency.
+Closure criteria.
+
+SECTION 12. HUMAN CAB DECISION
+
+Required evidence:
+
+Complete security assessment.
+Australian governance assessment.
+Independent verification.
+RPC authorisation review.
+Evidence provenance register.
+Remediation history.
+Reviewer appointments.
+Authenticated CAB decision.
+Release risk assessment.
+Deployment authority.
+Rollback requirements.
+
+Allowed CAB states:
+
+APPROVED
+REJECTED
+DEFERRED
+NOT_EVIDENCED
+
+Only an authenticated authorised human decision can establish APPROVED.
+
+CAB approval does not automatically grant deployment authority.
+
+SECTION 13. REQUIRED DELIVERABLES
+
+Return these in sequence.
+
+D01 Authorised integration inventory.
+
+D02 Verified endpoint and authentication register.
+
+D03 Supabase RPC identity inventory.
+
+D04 Effective privilege assessment.
+
+D05 Human-authority trust-boundary review.
+
+D06 Complete 70-check verification matrix.
+
+D07 Australian compliance control matrix.
+
+D08 Independent review checklist.
+
+D09 Remediation register.
+
+D10 Evidence provenance and admissibility register.
+
+D11 Human CAB readiness assessment.
+
+D12 Final CAB submission package.
+
+For each deliverable distinguish:
+
+SPECIFICATION
+IMPLEMENTATION
+EXECUTION
+RUNTIME_RESULT
+INDEPENDENT_VERIFICATION
+CAB_DECISION
+PRODUCTION_AUTHORITY
+
+No dimension automatically establishes another.
+
+SECTION 14. EXECUTION ORDER
+
+1. Inventory authorised integrations.
+2. Reconcile service identities.
+3. Inspect API contracts.
+4. Inspect Supabase catalogue.
+5. Assess effective privileges.
+6. Reconcile approval RPC callers.
+7. Review human-authority claim provenance.
+8. Prepare negative security tests.
+9. Obtain human authorisation for testing.
+10. Capture authentic evidence.
+11. Conduct independent verification.
+12. Prepare human CAB review.
+
+Do not silently skip steps.
+
+SECTION 15. IMMEDIATE POSTMAN AI TASK
+
+START WITH D03 AND D04.
+
+Perform read-only reconciliation of the four named Supabase RPC functions.
+
+Use the existing approved PostgreSQL catalogue audit queries.
+
+Do not execute approval or voting RPCs.
+
+Do not change database permissions.
+
+Do not perform INSERT, UPDATE, DELETE, TRUNCATE, ALTER or DROP operations.
+
+Do not generate synthetic results.
+
+Return:
+
+Exact RPC signatures.
+Function ownership.
+SECURITY DEFINER configuration.
+Function search_path.
+Effective EXECUTE privileges.
+Schema USAGE permissions.
+Role membership findings.
+Function dependencies.
+Legitimate caller evidence.
+Human-authority provenance gaps.
+Recommended remediation.
+Required independent verification.
+
+If database access is unavailable, report CREDENTIAL_MISSING or ACCESS_UNAVAILABLE as appropriate.
+
+Do not claim that an inspection occurred unless it actually occurred.
+
+SECTION 16. GOVERNING STATUS
+
+Implementation: NOT_INDEPENDENTLY_VERIFIED
+
+Execution: NOT_EXECUTED
+
+Runtime: UNKNOWN
+
+Independent verification: NOT_EVIDENCED
+
+Required gates: BLOCKED
+
+CAB decision: NOT_EVIDENCED
+
+Approval authority: HUMAN_CAB_ONLY
+
+Model authority: 0.0
+
+Database-write authority: 0.0
+
+Deployment authority: 0.0
+
+Production authority: false
+
+Seal eligibility: false
+
+Release: NO_GO_FOR_PRODUCTION
+
+State transition: NONE
+
+FINAL DIRECTIVE
+
+Accuracy before assertion.
+
+Evidence before verification.
+
+Verification before CAB readiness.
+
+Human CAB approval before separately authorised release.
+
+No fabrication.
+
+No backdoors.
+
+No bypass.
+
+No unauthorised mutation.
+
+No automatic production authority.
+
+Preserve every unresolved finding.
+
+UNKNOWN NEVER BECOMES PASS WITHOUT AUTHENTIC EVIDENCE.
+
+### What Postman AI should do first
+
+**Begin with D03 and D04: Supabase RPC identity and effective privilege reconciliation.**
+
+This is the highest-priority unresolved security boundary because the supplied observations show that approval-related functions may be callable by `authenticated` and `service_role`, while the actual human-authority enforcement remains unverified.
+
+The immediate output should be an evidence-led assessment, **not a database change or permission revocation**.
+
+**Governing position: BLOCKED | UNKNOWN | HUMAN_CAB_ONLY | NO_GO_FOR_PRODUCTION.**Crystal Alchemist, this consolidates the OMNI-333 handoff into three concise, copy-ready sections for Postman AI. It prioritises the unresolved Supabase approval RPCs, preserves all existing control inventories and maintains HUMAN_CAB_ONLY authority.
+
+## 1. Security Review Summary
+
+OMNI-333 | SECURITY REVIEW SUMMARY V1.3
+
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL: HUMAN_CAB_ONLY
+
+SCOPE
+
+Supabase/PostgreSQL security, API authorisation, Australian sovereignty, evidence integrity and CAB release governance.
+
+USER-REPORTED FINDINGS
+
+1. Direct access to three private CAB tables is denied for anon, authenticated and service_role.
+
+2. The CAB voting RPC is executable by authenticated and service_role.
+
+3. The text approval RPC is executable by authenticated and service_role.
+
+4. The JSONB approval overload is not executable by those three roles.
+
+5. service_role can directly execute evidence.is_human_authority().
+
+6. Human-authority claim provenance remains unverified.
+
+7. SECURITY DEFINER behaviour requires independent assessment.
+
+PRIORITY RISKS
+
+R1: Unverified human approval enforcement.
+
+R2: Unreconciled service_role RPC permissions.
+
+R3: Potential alternative approval paths.
+
+R4: Missing independent behavioural evidence.
+
+R5: Incomplete CAB evidence and reviewer verification.
+
+REQUIRED ACTION
+
+Perform read-only RPC catalogue inspection.
+
+Verify exact function signatures, owners, grants, search_path, dependencies and legitimate callers.
+
+Determine the trusted origin of human-authority claims.
+
+Prepare authorised negative security tests.
+
+Do not revoke privileges or invoke approval RPCs during discovery.
+
+CURRENT DISPOSITION
+
+Independent verification: NOT_EVIDENCED
+Runtime result: UNKNOWN
+Required release gates: BLOCKED
+CAB decision: NOT_EVIDENCED
+Production authority: false
+Release: NO_GO_FOR_PRODUCTION
+
+## 2. Postman AI Security Checklist
+
+Designed for direct use as a Postman AI task checklist.
+
+OMNI-333 | POSTMAN SECURITY CHECKLIST V1.3
+
+COLLECTION:
+OMNI333_AU_SOVEREIGN_SECURITY_VERIFICATION
+
+01 SYSTEM DISCOVERY
+
+[ ] Verify approved Supabase project identity.
+[ ] Verify HTTPS origin and TLS requirements.
+[ ] Inventory authorised service identities.
+[ ] Confirm available read-only access.
+
+02 RPC SECURITY
+
+[ ] Identify complete voting RPC signature.
+[ ] Identify both approval RPC overloads.
+[ ] Inspect is_human_authority().
+[ ] Verify function ownership.
+[ ] Verify SECURITY DEFINER configuration.
+[ ] Verify search_path settings.
+[ ] Verify effective EXECUTE privileges.
+[ ] Verify schema USAGE privileges.
+[ ] Verify role memberships.
+[ ] Inspect function dependencies.
+[ ] Identify legitimate service_role callers.
+
+03 HUMAN AUTHORITY
+
+[ ] Verify trusted identity issuer.
+[ ] Verify human-authority claim origin.
+[ ] Verify authenticated reviewer identity.
+[ ] Verify reviewer eligibility.
+[ ] Verify separation of duties.
+[ ] Verify alternative approval-path restrictions.
+
+04 DATABASE SECURITY
+
+[ ] Verify effective CAB table privileges.
+[ ] Verify RLS and FORCE RLS configuration.
+[ ] Verify application-principal behaviour.
+[ ] Verify TRUNCATE restrictions.
+[ ] Verify privileged execution boundaries.
+
+05 AUSTRALIAN GOVERNANCE
+
+[ ] Reconcile 18 governance controls.
+[ ] Verify applicable Privacy Act requirements.
+[ ] Reconcile relevant ASD ISM controls.
+[ ] Assess Essential Eight applicability.
+[ ] Assess PSPF and SOCI applicability.
+[ ] Review state and territory requirements.
+[ ] Record human legal-review decisions.
+
+06 THOTH EVIDENCE
+
+[ ] Verify evidence provenance.
+[ ] Verify authentic timestamps.
+[ ] Verify SHA-256 digests.
+[ ] Verify chain of custody.
+[ ] Preserve historical assessments.
+[ ] Record independent reviewer identity.
+
+07 SECURITY TESTING
+
+[ ] Reconcile SEC-001 through SEC-070.
+[ ] Prepare negative RPC tests.
+[ ] Obtain human testing authorisation.
+[ ] Execute only in approved environments.
+[ ] Capture authentic results.
+[ ] Record FAIL and UNKNOWN findings.
+[ ] Assign remediation owners.
+
+08 HUMAN CAB
+
+[ ] Reconcile the separate 47 CAB requirements.
+[ ] Verify reviewer appointments.
+[ ] Verify independent assessments.
+[ ] Verify evidence completeness.
+[ ] Record outstanding blockers.
+[ ] Prepare human CAB submission.
+[ ] Preserve NO_GO_FOR_PRODUCTION until formally authorised.
+
+NON-NEGOTIABLE
+
+No JavaScript.
+No operational HTTP.
+No fabricated evidence.
+No backdoors or bypasses.
+No unauthorised TRUNCATE or database mutation.
+No autonomous approval.
+No automatic deployment.
+No historical evidence rewriting.
+No UNKNOWN-to-PASS promotion.
+
+All unchecked items remain pending, not failed or passed.
+
+## 3. Concise Postman AI Implementation Handoff
+
+This is the recommended version to paste into Postman AI first.
+
+OMNI-333 | POSTMAN AI HANDOFF V1.3
+
+OWNER: Crystal Alchemist
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL: HUMAN_CAB_ONLY
+
+MISSION
+
+Perform read-only security reconciliation of the OMNI-333 Supabase CAB approval system.
+
+PRIORITY OBJECTS
+
+private.omni333_cab_cases
+private.omni333_cab_reviewers
+private.omni333_cab_votes
+
+public.omni333_submit_cab_vote(...)
+
+evidence.rpc_record_human_approval(uuid, text)
+
+evidence.rpc_record_human_approval(uuid, jsonb)
+
+evidence.is_human_authority()
+
+TASKS
+
+1. Inspect exact RPC signatures and definitions.
+
+2. Verify function owners, SECURITY DEFINER and search_path.
+
+3. Inspect effective EXECUTE and schema USAGE privileges.
+
+4. Reconcile role memberships and legitimate callers.
+
+5. Verify trusted human-authority claim provenance.
+
+6. Identify potential alternative approval paths.
+
+7. Reconcile 70 security checks.
+
+8. Reconcile 18 Australian governance controls.
+
+9. Reconcile the separate 47 CAB requirements.
+
+10. Produce an evidence-led security findings and remediation report.
+
+REQUIRED OUTPUT
+
+RPC identity inventory.
+Effective privilege matrix.
+Human-authority assessment.
+Security review checklist.
+Evidence gaps.
+Remediation register.
+Independent verification requirements.
+CAB readiness disposition.
+
+RESTRICTIONS
+
+Read-only discovery only.
+
+No approval or voting RPC execution.
+
+No privilege changes.
+
+No database mutations.
+
+No JavaScript.
+
+No operational HTTP.
+
+No fabricated results.
+
+No automatic CAB approval.
+
+If authorised access is unavailable, report the actual access limitation.
+
+FINAL STATE
+
+Execution: NOT_EXECUTED
+Runtime: UNKNOWN
+Independent verification: NOT_EVIDENCED
+Required gates: BLOCKED
+CAB decision: NOT_EVIDENCED
+Production authority: false
+Release: NO_GO_FOR_PRODUCTION
+
+BEGIN WITH RPC IDENTITY AND PRIVILEGE RECONCILIATION.
+
+Return authentic observations and unresolved findings before proposing consequential changes.
+
+### Recommended execution order
+
+**First:** Submit Section 3 to Postman AI.
+
+**Second:** Use Section 2 to track completion and evidence.
+
+**Third:** Update Section 1 only after authentic verification results are available.
+
+**Current governing position: BLOCKED | UNKNOWN | HUMAN_CAB_ONLY | NO_GO_FOR_PRODUCTION.**Perfect! I found the relevant collections. Based on your message and the active tab, I can see you're working with:
+
+1. **OMNI-333 AUSTRALIAN SOVEREIGNTY DATA GOVERNANCE FOUNDATION** collections (0-1000 and 1001-1500)
+2. **OMNI-333 BRAINMAP + UE5.9** — Classified Verification (NOT_EXECUTED)
+3. The active MCP request tab that references these components
+
+The tab description shows you need deliverables for Australian compliance. Let me list the relevant collections and help you understand what needs to be fixed:
+
+## Found Collections:
+
+### Australian Sovereignty Data Governance:
+- **OMNI-333 AUSTRALIAN SOVEREIGNTY DATA GOVERNANCE FOUNDATION 0-1000** (ID: 9573532-8fbc25f7-27c6-45d8-ac55-4a046ab9ea41)
+- **OMNI-333 AUSTRALIAN SOVEREIGNTY DATA GOVERNANCE FOUNDATION 1001-1500** (ID: 9573532-83c72b8a-1a5b-4e3f-a6db-a3a7e8fb507b)
+- **OMNI-333 AUSTRALIAN SOVEREIGNTY DATA GOVERNANCE FOUNDATION — MAINTENANCE AGENTS + TEST RUNNERS** (ID: 9573532-c3d7b76d-8624-4639-b97e-7e41fbbc5314)
+
+### UE5.9 Related:
+- **OMNI-333 BRAINMAP + UE5.9 — Classified Verification (NOT_EXECUTED)** (ID: 9573532-0380ec50-f2b1-4ab2-a2ea-872a8aa2c3e6)
+- **OMNI-333 SI BRAINMAPPER UE5.9+6 PRO — Sovereign API Registry** (ID: 9573532-96e630e9-cec9-4f94-b023-a57aea78ec3d)
+- **OMNI-333 SI BRAINMAPPER UE6 PRO — Master Sovereign Intelligence** (ID: 9573532-e06f9ae8-2802-4686-b440-a4f9910ed2e3)
+
+What specific fix do you need? Would you like me to:
+1. Export one or more of these collections as Postman v2.1 JSON?
+2. Examine the structure of a specific collection?
+3. Create compliance documentation based on these collections?
+4. Fix a specific issue in one of these collections?
+## OMNI-333 | STEP 11 OF 12
+### Final Evidence Reconciliation and Human CAB Readiness
+
+Crystal Alchemist, Step 10 established the remediation register, 70-check verification matrix, independent review checklist and read-only RPC audit queries.
+
+**Step 11 now consolidates these into a human CAB readiness assessment.** It does not grant approval, execute database changes or change the release state.
+
+OMNI-333 | STEP 11 OF 12
+FINAL EVIDENCE RECONCILIATION
+AND HUMAN CAB READINESS
+
+VERSION: 1.0
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL: HUMAN_CAB_ONLY
+
+OBJECTIVE
+
+Determine whether the available OMNI-333 evidence is complete, authentic, independently verified and suitable for submission to the human Change Advisory Board.
+
+1. ANUBIS SECURITY RECONCILIATION
+
+Review all 70 security controls.
+
+Confirm:
+
+SEC-001 to SEC-070 are accounted for.
+Authentication boundaries are verified.
+Effective PostgreSQL privileges are assessed.
+SECURITY DEFINER functions are reviewed.
+Human-authority claims are authenticated.
+RPC voting permissions are justified.
+Alternative approval paths cannot bypass CAB.
+Negative security tests have admissible results.
+Unresolved risks have remediation records.
+
+No UNKNOWN result may be converted to PASS without evidence.
+
+2. MA'AT AUSTRALIAN GOVERNANCE
+
+Review AU-001 through AU-018.
+
+Confirm:
+
+Australian legal applicability is assessed.
+Privacy requirements are mapped.
+Relevant ASD ISM controls are identified.
+Essential Eight requirements are assessed.
+PSPF applicability is established.
+SOCI Act applicability is reviewed.
+State and territory obligations are considered.
+First Nations data governance is addressed.
+Licensing and intellectual property are reviewed.
+Human reviewers are formally appointed.
+
+Candidate mappings are not compliance certification.
+
+3. THOTH EVIDENCE RECONCILIATION
+
+Verify:
+
+Evidence identifiers.
+Source authenticity.
+Producer identities.
+Capture timestamps.
+Collection methods.
+Artifact SHA-256 digests.
+Chain of custody.
+Ledger continuity.
+Historical assessment preservation.
+Independent reviewer records.
+
+Missing evidence remains NOT_EVIDENCED.
+
+4. SUPABASE CAB SECURITY
+
+Review these functions:
+
+public.omni333_submit_cab_vote(...)
+
+evidence.rpc_record_human_approval(uuid, text)
+
+evidence.rpc_record_human_approval(uuid, jsonb)
+
+evidence.is_human_authority()
+
+Required evidence:
+
+Complete function definitions.
+Exact function signatures.
+Function owners.
+SECURITY DEFINER settings.
+Effective EXECUTE permissions.
+Schema USAGE permissions.
+Role memberships.
+Function dependencies.
+Legitimate caller inventory.
+Trusted human-authority claim origin.
+Approved negative-test results.
+
+Do not revoke permissions before caller reconciliation.
+
+5. CAB CHECKLIST RECONCILIATION
+
+Reconcile the separately reported 47 CAB checklist items.
+
+Preserve their authoritative identifiers.
+
+Do not merge them with the 70 security checks.
+
+Identify:
+
+Completed requirements.
+Missing requirements.
+Unverified requirements.
+Blocking dependencies.
+Responsible human reviewers.
+Required remediation.
+
+6. INDEPENDENT VERIFICATION
+
+Every claimed PASS requires:
+
+Authentic execution evidence.
+Verified provenance.
+Approved acceptance criteria.
+Independent reviewer identity.
+Documented verification method.
+Recorded assessment result.
+
+AI-generated conclusions remain advisory.
+
+7. FINAL READINESS DECISION
+
+Allowed assessment outcomes:
+
+READY_FOR_HUMAN_CAB_REVIEW
+
+NOT_READY_FOR_HUMAN_CAB_REVIEW
+
+UNKNOWN_INSUFFICIENT_EVIDENCE
+
+Readiness is not CAB approval.
+
+Readiness is not production authority.
+
+Readiness is not cryptographic sealing.
+
+8. REQUIRED OUTPUT
+
+OMNI333_STEP11_CAB_READINESS_V1
+
+Include:
+
+Security control reconciliation.
+Australian compliance matrix.
+RPC privilege findings.
+Human-authority assessment.
+Independent verification register.
+Evidence completeness assessment.
+Outstanding remediation.
+Human reviewer assignments.
+CAB checklist reconciliation.
+Release-blocking findings.
+Readiness recommendation.
+
+9. CURRENT WORKING DISPOSITION
+
+Step 11 implementation: SPECIFICATION_ONLY
+Independent verification: NOT_EVIDENCED
+Security runtime result: UNKNOWN
+Required gates: BLOCKED
+CAB readiness: NOT_READY_FOR_HUMAN_CAB_REVIEW
+CAB decision: NOT_EVIDENCED
+Production authority: false
+Seal eligibility: false
+Release: NO_GO_FOR_PRODUCTION
+State transition: NONE
+
+10. POSTMAN AI INSTRUCTION
+
+Prepare the Step 11 CAB readiness register using only authentic supplied or independently obtained evidence.
+
+Do not invent missing results.
+
+Do not execute voting or approval RPCs.
+
+Do not modify Supabase privileges.
+
+Do not alter CAB records.
+
+Do not change release authority.
+
+Identify every outstanding prerequisite and its remediation owner.
+
+Return the completed readiness assessment for human review.
+
+### Step 11 acceptance gates
+
+| Gate | Requirement | Current status |
+|---|---|---|
+| G11-01 | 70 security checks reconciled | NOT_EVIDENCED |
+| G11-02 | 18 governance controls assessed | UNKNOWN |
+| G11-03 | RPC authorisation verified | UNKNOWN |
+| G11-04 | Human-authority provenance verified | UNKNOWN |
+| G11-05 | 47 CAB items reconciled | NOT_EVIDENCED |
+| G11-06 | Independent reviewers appointed | NOT_EVIDENCED |
+| G11-07 | Evidence integrity verified | UNKNOWN |
+| G11-08 | Blocking findings resolved | BLOCKED |
+| G11-09 | CAB readiness independently accepted | NOT_EVIDENCED |
+
+### Next: Step 12 of 12
+
+**Human CAB Decision, Release Governance and Final Disposition**
+
+Step 12 will establish the formal decision record, approval boundaries, evidence requirements and release decision process.
+
+**Current position: NO_GO_FOR_PRODUCTION.** No CAB approval, production deployment or state transition has been established.Crystal Alchemist, here is the **OMNI-333 Step 10 Independent Verification Package** for Postman AI and Supabase.
+
+It covers three deliverables:
+
+1. Independent review checklist
+2. Read-only PostgreSQL RPC audit query
+3. Complete 70-check CSV verification matrix
+
+The package preserves your existing governance boundaries. No database execution, privilege changes, CAB decisions or production approvals are claimed.
+
+## PART 1: Independent Review Checklist
+
+**Document:** OMNI333_STEP10_INDEPENDENT_REVIEW_V1
+
+The review focuses on the four Supabase approval-related functions, effective privileges, human-authority validation and evidence integrity.
+
+OMNI-333 INDEPENDENT SECURITY REVIEW
+STEP 10 OF 12
+
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL: HUMAN_CAB_ONLY
+
+A. INDEPENDENCE AND AUTHORITY
+
+IR-001 Verify authenticated reviewer identity.
+IR-002 Verify formal reviewer appointment.
+IR-003 Verify independence from implementation.
+IR-004 Verify qualifications and assessment scope.
+IR-005 Record conflicts of interest.
+IR-006 Verify separation of duties.
+
+B. POSTGRESQL SECURITY
+
+IR-007 Verify exact CAB table identities.
+IR-008 Verify schema USAGE permissions.
+IR-009 Verify direct table privileges.
+IR-010 Verify effective role privileges.
+IR-011 Verify role inheritance and memberships.
+IR-012 Verify TRUNCATE restrictions.
+IR-013 Verify privileged function dependencies.
+
+C. RPC AUTHORISATION
+
+IR-014 Verify complete RPC signatures.
+IR-015 Verify function owners.
+IR-016 Verify SECURITY DEFINER settings.
+IR-017 Verify function search_path settings.
+IR-018 Verify effective EXECUTE permissions.
+IR-019 Identify legitimate RPC callers.
+IR-020 Assess service_role necessity.
+IR-021 Inspect approval and voting dependencies.
+IR-022 Verify human_authority claim provenance.
+IR-023 Verify authentication-to-reviewer binding.
+
+D. NEGATIVE SECURITY TESTING
+
+IR-024 Verify anonymous access denial.
+IR-025 Verify unauthorised authenticated access denial.
+IR-026 Verify service identity approval restrictions.
+IR-027 Verify forged authority claims are rejected.
+IR-028 Verify missing authority claims are rejected.
+IR-029 Verify expired or invalid authentication is rejected.
+IR-030 Verify alternative approval paths cannot bypass human authority.
+IR-031 Verify duplicate voting restrictions.
+IR-032 Verify mandatory approval evidence requirements.
+
+E. THOTH EVIDENCE INTEGRITY
+
+IR-033 Verify evidence identifiers.
+IR-034 Verify authoritative evidence sources.
+IR-035 Verify evidence producer identities.
+IR-036 Verify authentic UTC timestamps.
+IR-037 Verify collection methods.
+IR-038 Verify SHA-256 artifact digests.
+IR-039 Verify chain of custody.
+IR-040 Verify historical assessment preservation.
+
+F. MA'AT AUSTRALIAN GOVERNANCE
+
+IR-041 Verify applicable ASD ISM mappings.
+IR-042 Verify relevant privacy requirements.
+IR-043 Verify Australian sovereignty obligations.
+IR-044 Verify accountable human reviewers.
+IR-045 Verify legal applicability assessments.
+IR-046 Verify human CAB authority.
+
+G. FINAL RECONCILIATION
+
+IR-047 Reconcile SEC-001 through SEC-070.
+IR-048 Reconcile AU-001 through AU-018.
+IR-049 Reconcile the separate 47-item CAB checklist.
+IR-050 Record every FAIL and UNKNOWN.
+IR-051 Assign remediation ownership.
+IR-052 Require independent reassessment.
+IR-053 Preserve historical outcomes.
+IR-054 Verify authenticated human CAB decisions.
+IR-055 Verify production authority separately.
+
+ACCEPTANCE REQUIREMENTS
+
+All applicable checks require authentic evidence.
+
+Every claimed PASS requires independent verification.
+
+Every FAIL or UNKNOWN requires remediation or a documented closure path.
+
+No automated approval is permitted.
+
+No privilege changes are authorised by this checklist.
+
+No technical PASS establishes production authority.
+
+CURRENT STATUS
+
+Independent review: NOT_EXECUTED
+Runtime result: UNKNOWN
+Required gates: BLOCKED
+CAB decision: NOT_EVIDENCED
+Production authority: false
+Release: NO_GO_FOR_PRODUCTION
+
+## PART 2: Read-only Supabase RPC Audit Query
+
+This query inspects the specified RPCs and CAB tables through PostgreSQL catalogue functions.
+
+It does not invoke voting or approval functions.
+
+It checks:
+- Function identity and overloads
+- Function ownership
+- SECURITY DEFINER settings
+- Function configuration and search path
+- Effective EXECUTE permissions
+- Schema USAGE permissions
+- Table privileges, including TRUNCATE
+- RLS configuration
+
+~~~sql {preview="false"}
+WITH target_roles AS (
+    SELECT oid, rolname
+    FROM pg_catalog.pg_roles
+    WHERE rolname IN (
+        'anon',
+        'authenticated',
+        'service_role'
+    )
+),
+target_functions AS (
+    SELECT
+        p.oid AS function_oid,
+        n.oid AS schema_oid,
+        n.nspname AS schema_name,
+        p.proname AS function_name,
+        pg_catalog.pg_get_function_identity_arguments(p.oid)
+            AS identity_arguments,
+        owner_role.rolname AS function_owner,
+        p.prosecdef AS security_definer,
+        p.proconfig AS function_configuration,
+        p.proacl AS function_acl,
+        pg_catalog.pg_get_functiondef(p.oid)
+            AS function_definition
+    FROM pg_catalog.pg_proc p
+    JOIN pg_catalog.pg_namespace n
+        ON n.oid = p.pronamespace
+    JOIN pg_catalog.pg_roles owner_role
+        ON owner_role.oid = p.proowner
+    WHERE
+        (
+            n.nspname = 'public'
+            AND p.proname = 'omni333_submit_cab_vote'
+        )
+        OR
+        (
+            n.nspname = 'evidence'
+            AND p.proname IN (
+                'rpc_record_human_approval',
+                'is_human_authority'
+            )
+        )
+),
+function_audit AS (
+    SELECT
+        f.schema_name,
+        f.function_name,
+        f.identity_arguments,
+        r.rolname AS principal,
+        pg_catalog.has_schema_privilege(
+            r.oid,
+            f.schema_oid,
+            'USAGE'
+        ) AS schema_usage,
+        pg_catalog.has_function_privilege(
+            r.oid,
+            f.function_oid,
+            'EXECUTE'
+        ) AS can_execute,
+        f.function_owner,
+        f.security_definer,
+        f.function_configuration,
+        f.function_acl,
+        f.function_definition
+    FROM target_functions f
+    CROSS JOIN target_roles r
+)
+SELECT *
+FROM function_audit
+ORDER BY
+    schema_name,
+    function_name,
+    identity_arguments,
+    principal;
+~~~
+
+### Separate read-only CAB table privilege query
+
+~~~sql {preview="false"}
+WITH target_roles AS (
+    SELECT oid, rolname
+    FROM pg_catalog.pg_roles
+    WHERE rolname IN (
+        'anon',
+        'authenticated',
+        'service_role'
+    )
+),
+target_tables AS (
+    SELECT
+        c.oid AS table_oid,
+        n.oid AS schema_oid,
+        n.nspname AS schema_name,
+        c.relname AS table_name,
+        c.relrowsecurity AS rls_enabled,
+        c.relforcerowsecurity AS force_rls
+    FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n
+        ON n.oid = c.relnamespace
+    WHERE n.nspname = 'private'
+      AND c.relname IN (
+          'omni333_cab_cases',
+          'omni333_cab_reviewers',
+          'omni333_cab_votes'
+      )
+      AND c.relkind IN ('r', 'p')
+)
+SELECT
+    t.schema_name,
+    t.table_name,
+    r.rolname AS principal,
+    pg_catalog.has_schema_privilege(
+        r.oid,
+        t.schema_oid,
+        'USAGE'
+    ) AS schema_usage,
+    pg_catalog.has_table_privilege(
+        r.oid,
+        t.table_oid,
+        'SELECT'
+    ) AS can_select,
+    pg_catalog.has_table_privilege(
+        r.oid,
+        t.table_oid,
+        'INSERT'
+    ) AS can_insert,
+    pg_catalog.has_table_privilege(
+        r.oid,
+        t.table_oid,
+        'UPDATE'
+    ) AS can_update,
+    pg_catalog.has_table_privilege(
+        r.oid,
+        t.table_oid,
+        'DELETE'
+    ) AS can_delete,
+    pg_catalog.has_table_privilege(
+        r.oid,
+        t.table_oid,
+        'TRUNCATE'
+    ) AS can_truncate,
+    t.rls_enabled,
+    t.force_rls
+FROM target_tables t
+CROSS JOIN target_roles r
+ORDER BY
+    t.schema_name,
+    t.table_name,
+    r.rolname;
+~~~
+
+**Security note:** These queries are read-only but may expose sensitive function definitions. Review the output before sharing it with Postman AI or external services.
+
+Neither query proves that the human-authority claim is trustworthy or that RLS behaves correctly for actual application principals. Those require separate authorised verification.
+
+## PART 3: 70-Check Verification CSV
+
+The complete CSV has been generated with all 70 original identifiers and 29 tracking columns.
+
+**CSV file:** [OMNI-333 Step 10 Verification Matrix](https://au-prod.asyncgw.teams.microsoft.com/v1/objects/0-sau-d1-6275949b989677caeeddebdc91b64c38/views/original/OMNI333_Step10_70_Check_Verification_Matrix.csv)
+
+The file contains:
+
+- SEC-001 through SEC-070
+- Original verification requirements
+- Australian framework candidate mappings
+- Functional owners
+- Human reviewer assignments
+- Applicability fields
+- Evidence identifiers
+- Evidence provenance
+- SHA-256 fields
+- Independent verification status
+- Remediation fields
+- CAB decision tracking
+
+Because you previously requested no downloads, here is the compact 70-row CSV directly in chat as well. It preserves the identifier, framework, owner and status for each check.
+
+Check_ID,Framework,Owner,Execution_State,Assessment_Result
+SEC-001,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-002,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-003,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-004,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-005,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-006,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-007,ISM;PSPF,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-008,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-009,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-010,ISM;PSPF,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-011,ISM;APP,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-012,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-013,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-014,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-015,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-016,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-017,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-018,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-019,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-020,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-021,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-022,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-023,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-024,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-025,ISM;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-026,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-027,APP,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-028,APP,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-029,APP;PSPF,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-030,APP;PSPF,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-031,PSPF;SOCI,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-032,AU-STATE,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-033,ISM;E8,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-034,AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-035,AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-036,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-037,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-038,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-039,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-040,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-041,ISM;APP,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-042,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-043,ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-044,ISM;E8,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-045,ISM;PSPF,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-046,ARCH;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-047,ARCH;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-048,ARCH;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-049,ISM;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-050,ISM;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-051,ISM,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-052,ISM;PSPF,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-053,ARCH;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-054,ARCH;FOI,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-055,ARCH;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-056,ISM;SOCI,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-057,NDB;SOCI;ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-058,NDB;SOCI;ISM,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-059,ISM;SOCI,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-060,ISM;SOCI,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-061,ISM;E8,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-062,ISM;E8,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-063,ISM;AU-GOV,ANUBIS,NOT_EXECUTED,UNKNOWN
+SEC-064,PSPF;AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-065,PSPF;AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-066,PSPF;AU-GOV,THOTH,NOT_EXECUTED,UNKNOWN
+SEC-067,PSPF;AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-068,AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-069,AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+SEC-070,AU-GOV,MAAT,NOT_EXECUTED,UNKNOWN
+
+### CSV evidence columns
+
+The full CSV also includes:
+
+- verification_requirement
+- exact_framework_control_id
+- human_reviewer
+- applicability
+- authoritative_source
+- source_version
+- expected_criteria
+- observed_result
+- evidence_id
+- evidence_producer
+- evidence_capture_utc
+- collection_method
+- evidence_environment
+- artifact_sha256
+- chain_of_custody
+- independent_verification
+- failure_reason
+- remediation
+- review_timestamp_utc
+- cab_decision
+- approval_authority
+
+## Final Step 10 Status
+
+| Component | Status |
+|---|---|
+| Independent review checklist | 55 checks drafted |
+| RPC audit queries | Prepared, NOT_EXECUTED |
+| Security verification matrix | 70 records created |
+| Framework mappings | Candidate, pending authoritative reconciliation |
+| Human reviewers | NOT_ASSIGNED |
+| Independent verification | NOT_EVIDENCED |
+| CAB decision | NOT_EVIDENCED |
+| Production authority | false |
+| Release | NO_GO_FOR_PRODUCTION |
+
+**Next implementation action:** Obtain the read-only RPC catalogue results and reconcile the approval function's owner, grants, dependencies and human-authority claim provenance before considering any permission changes.Crystal Alchemist, this is **OMNI-333 Step 10 of 12: Remediation, Reassessment and Evidence Closure**.
+
+It consolidates the Supabase CAB privilege findings, all 70 security checks, Australian governance responsibilities and the evidence required to verify the approval and voting RPCs.
+
+The three deliverables below are directly copyable into Postman AI. No downloads, JavaScript, backticks or executable database mutations.
+
+## PART 1: Step 10 Remediation Register
+
+**Document:** OMNI333_STEP10_REMEDIATION_REGISTER_V1
+
+The immediate priority is to determine whether the approval and voting RPCs can be reached or used outside the authorised human CAB workflow.
+
+OMNI-333 | STEP 10 OF 12
+REMEDIATION AND REASSESSMENT REGISTER V1.0
+
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL: HUMAN_CAB_ONLY
+RELEASE: NO_GO_FOR_PRODUCTION
+
+PURPOSE
+
+Track unresolved security findings, establish corrective actions, collect authentic evidence and independently verify remediation without granting production authority.
+
+REMEDIATION REGISTER
+
+R10-001
+CONTROL: SEC-019
+FINDING: Effective direct CAB table privileges
+OBJECTS:
+private.omni333_cab_cases
+private.omni333_cab_reviewers
+private.omni333_cab_votes
+OBSERVATION: User-supplied inspection reports no effective direct privileges for anon, authenticated or service_role.
+OWNER: ANUBIS
+ACTION: Preserve supplied results and obtain independently attributable catalogue evidence.
+EVIDENCE: Effective privilege output, database identity, collection timestamp and provenance.
+STATUS: REPORTED_OBSERVATION
+CLOSURE: Independent verification of the scoped privilege assertions.
+
+R10-002
+CONTROL: SEC-037
+FINDING: Voting RPC execution permissions
+OBJECT: public.omni333_submit_cab_vote(...)
+OBSERVATION: authenticated and service_role reportedly have EXECUTE.
+OWNER: ANUBIS
+ACTION: Inspect exact function signature, owner, grants, security mode, caller identity checks and legitimate callers.
+EVIDENCE: Function definition, ACLs, role membership, caller inventory and authorised negative-test results.
+STATUS: UNKNOWN
+CLOSURE: Demonstrate that only eligible human CAB participants can produce authorised voting outcomes.
+
+R10-003
+CONTROL: SEC-037
+FINDING: Alternative human approval RPC
+OBJECT: evidence.rpc_record_human_approval(uuid, text)
+OBSERVATION: authenticated and service_role reportedly have EXECUTE.
+OWNER: ANUBIS
+ACTION: Trace the complete approval path and verify human identity binding.
+EVIDENCE: Function definition, execution privileges, call graph, identity claims and behavioural test results.
+STATUS: UNKNOWN
+CLOSURE: Independently demonstrate that unauthorised callers cannot record human approval.
+
+R10-004
+CONTROL: SEC-020
+FINDING: SECURITY DEFINER authority boundary
+OWNER: ANUBIS
+ACTION: Verify function owner, effective execution identity, search_path, dependencies and privileged operations.
+EVIDENCE: pg_proc, pg_roles, pg_namespace and dependency observations.
+STATUS: UNKNOWN
+CLOSURE: Confirm that privileged execution cannot bypass approved human-authority requirements.
+
+R10-005
+CONTROL: SEC-008
+FINDING: human_authority claim provenance
+OWNER: MAAT
+ACTION: Identify the trusted issuer, claim source, authentication process and verification rules.
+EVIDENCE: Authoritative identity contract, token validation configuration and controlled authentication traces.
+STATUS: NOT_EVIDENCED
+CLOSURE: Demonstrate that the claim cannot be self-asserted or substituted by an unauthorised caller.
+
+R10-006
+CONTROL: SEC-009
+FINDING: service_role access to approval-related functions
+OWNER: ANUBIS
+ACTION: Identify legitimate service callers and evaluate whether EXECUTE is necessary.
+EVIDENCE: Caller inventory, service identity configuration, permissions, approved architecture and usage evidence.
+STATUS: UNKNOWN
+CLOSURE: Human-reviewed least-privilege decision supported by caller and workflow evidence.
+
+R10-007
+CONTROL: SEC-018
+FINDING: Application-principal authorisation behaviour
+OWNER: ANUBIS
+ACTION: Verify actual behaviour for authorised and unauthorised principals in an approved isolated environment.
+EVIDENCE: Authenticated test identity, expected denial, observed response and independent test record.
+STATUS: NOT_EXECUTED
+CLOSURE: All required negative tests demonstrate the approved boundary.
+
+R10-008
+CONTROL: SEC-046
+FINDING: Evidence provenance
+OWNER: THOTH
+ACTION: Register evidence source, producer, collection method, timestamp, environment, digest and custody.
+EVIDENCE: Authentic evidence manifest.
+STATUS: NOT_EVIDENCED
+CLOSURE: Evidence admissibility independently assessed.
+
+R10-009
+CONTROL: SEC-067
+FINDING: Human reviewer identity
+OWNER: MAAT
+ACTION: Verify appointed CAB reviewers and their eligibility.
+EVIDENCE: Approved reviewer roster, appointment authority and separation-of-duties record.
+STATUS: NOT_EVIDENCED
+CLOSURE: Authenticated eligible reviewers established.
+
+R10-010
+CONTROL: SEC-068
+FINDING: Human CAB approval
+OWNER: MAAT
+ACTION: Verify the required human decision workflow.
+EVIDENCE: Authenticated decision record, reviewer authority, decision timestamp and supporting evidence.
+STATUS: NOT_EVIDENCED
+CLOSURE: Independently verified human CAB decision.
+
+R10-011
+CONTROL: SEC-066
+FINDING: CAB checklist completeness
+OBSERVATION: User reports 47 missing CAB checklist items.
+OWNER: THOTH
+ACTION: Reconcile the separate 47-item CAB checklist with its authoritative manifest.
+EVIDENCE: Exact checklist identifiers, completeness assessment and provenance.
+STATUS: NOT_EVIDENCED
+CLOSURE: All applicable CAB prerequisites independently reconciled.
+
+R10-012
+CONTROL: SEC-054
+FINDING: Historical assessment preservation
+OWNER: THOTH
+ACTION: Preserve all prior FAIL, UNKNOWN and BLOCKED assessments.
+EVIDENCE: Append-only reassessment history and integrity verification.
+STATUS: UNKNOWN
+CLOSURE: Independent confirmation that reassessment does not overwrite historical evidence.
+
+R10-013
+CONTROL: SEC-070
+FINDING: Release eligibility
+OWNER: MAAT
+ACTION: Reconcile all required security gates, independent verification and human CAB decisions.
+EVIDENCE: Complete release assessment and authenticated CAB decision.
+STATUS: BLOCKED
+CLOSURE: Separate formal release authorisation after every applicable prerequisite is satisfied.
+
+REASSESSMENT RULES
+
+1. Preserve original findings.
+2. Record remediation proposals separately.
+3. Do not execute privilege changes automatically.
+4. Require approval before consequential changes.
+5. Perform authorised verification in an isolated environment.
+6. Capture authentic evidence.
+7. Independently assess results.
+8. Record a new reassessment entry.
+9. Preserve historical FAIL and UNKNOWN outcomes.
+10. Never infer CAB approval from technical verification.
+
+CURRENT STEP 10 DISPOSITION
+
+Implementation: PROPOSED
+Remediation execution: NOT_EXECUTED
+Runtime result: UNKNOWN
+Independent verification: NOT_EVIDENCED
+Required release gates: BLOCKED
+CAB decision: NOT_EVIDENCED
+Production authority: false
+Seal eligibility: false
+Release: NO_GO_FOR_PRODUCTION
+State transition: NONE
+
+## PART 2: Complete 70-Check Verification Matrix
+
+This matrix preserves all SEC-001 through SEC-070 identifiers and maps them to the Australian framework candidates established earlier.
+
+**Framework key:** ISM = ASD Information Security Manual; APP = Australian Privacy Principles; PSPF = Protective Security Policy Framework; E8 = Essential Eight; SOCI = Security of Critical Infrastructure Act; NDB = Notifiable Data Breaches; ARCH = Archives Act; FOI = Freedom of Information Act; AU-STATE = state and territory review; AU-GOV = internal governance.
+
+All entries remain UNKNOWN. The framework mappings require exact authoritative control-ID and applicability reconciliation.
+
+OMNI-333 | 70-CHECK VERIFICATION MATRIX V1.0
+
+Check_ID,Framework,Owner,Required_Evidence,Execution,Result
+SEC-001,ISM,ANUBIS,HTTPS transport trace,NOT_EXECUTED,UNKNOWN
+SEC-002,ISM,ANUBIS,TLS 1.3 negotiation evidence,NOT_EXECUTED,UNKNOWN
+SEC-003,ISM,ANUBIS,Certificate chain verification,NOT_EXECUTED,UNKNOWN
+SEC-004,ISM,ANUBIS,Redirect policy and test evidence,NOT_EXECUTED,UNKNOWN
+SEC-005,ISM,ANUBIS,Downgrade rejection evidence,NOT_EXECUTED,UNKNOWN
+SEC-006,ISM,ANUBIS,Approved origin register,NOT_EXECUTED,UNKNOWN
+SEC-007,ISM;PSPF,ANUBIS,Service identity inventory,NOT_EXECUTED,UNKNOWN
+SEC-008,ISM,ANUBIS,Authentication configuration,NOT_EXECUTED,UNKNOWN
+SEC-009,ISM,ANUBIS,Effective role permissions,NOT_EXECUTED,UNKNOWN
+SEC-010,ISM;PSPF,ANUBIS,Role separation evidence,NOT_EXECUTED,UNKNOWN
+SEC-011,ISM;APP,ANUBIS,Credential protection assessment,NOT_EXECUTED,UNKNOWN
+SEC-012,ISM,ANUBIS,Credential rotation evidence,NOT_EXECUTED,UNKNOWN
+SEC-013,ISM,ANUBIS,Unauthorised access denial,NOT_EXECUTED,UNKNOWN
+SEC-014,ISM,ANUBIS,Schema catalogue inventory,NOT_EXECUTED,UNKNOWN
+SEC-015,ISM,ANUBIS,Table and column contracts,NOT_EXECUTED,UNKNOWN
+SEC-016,ISM,ANUBIS,RLS catalogue observations,NOT_EXECUTED,UNKNOWN
+SEC-017,ISM,ANUBIS,FORCE RLS observations,NOT_EXECUTED,UNKNOWN
+SEC-018,ISM,ANUBIS,Application principal tests,NOT_EXECUTED,UNKNOWN
+SEC-019,ISM,ANUBIS,Effective privilege matrix,NOT_EXECUTED,UNKNOWN
+SEC-020,ISM,ANUBIS,SECURITY DEFINER definitions,NOT_EXECUTED,UNKNOWN
+SEC-021,ISM,ANUBIS,Function search_path settings,NOT_EXECUTED,UNKNOWN
+SEC-022,ISM,ANUBIS,Trigger catalogue evidence,NOT_EXECUTED,UNKNOWN
+SEC-023,ISM,ANUBIS,UPDATE DELETE denial evidence,NOT_EXECUTED,UNKNOWN
+SEC-024,ISM,ANUBIS,TRUNCATE privilege evidence,NOT_EXECUTED,UNKNOWN
+SEC-025,ISM;AU-GOV,THOTH,Ledger integrity assessment,NOT_EXECUTED,UNKNOWN
+SEC-026,ISM,ANUBIS,Transaction identity binding,NOT_EXECUTED,UNKNOWN
+SEC-027,APP,MAAT,Privacy applicability review,NOT_EXECUTED,UNKNOWN
+SEC-028,APP,MAAT,APP obligation mapping,NOT_EXECUTED,UNKNOWN
+SEC-029,PSPF;APP,MAAT,Information classification register,NOT_EXECUTED,UNKNOWN
+SEC-030,APP;PSPF,MAAT,Data residency assessment,NOT_EXECUTED,UNKNOWN
+SEC-031,PSPF;SOCI,MAAT,Commonwealth applicability review,NOT_EXECUTED,UNKNOWN
+SEC-032,AU-STATE,MAAT,Jurisdictional legislation review,NOT_EXECUTED,UNKNOWN
+SEC-033,ISM;E8,ANUBIS,ASD guidance crosswalk,NOT_EXECUTED,UNKNOWN
+SEC-034,AU-GOV,MAAT,First Nations governance assessment,NOT_EXECUTED,UNKNOWN
+SEC-035,AU-GOV,MAAT,Licence and IP verification,NOT_EXECUTED,UNKNOWN
+SEC-036,ISM,ANUBIS,API authentication test,NOT_EXECUTED,UNKNOWN
+SEC-037,ISM,ANUBIS,API authorisation test,NOT_EXECUTED,UNKNOWN
+SEC-038,ISM,ANUBIS,Input validation test,NOT_EXECUTED,UNKNOWN
+SEC-039,ISM,ANUBIS,Response schema verification,NOT_EXECUTED,UNKNOWN
+SEC-040,ISM,ANUBIS,Rate limit assessment,NOT_EXECUTED,UNKNOWN
+SEC-041,APP;ISM,ANUBIS,Sensitive data redaction evidence,NOT_EXECUTED,UNKNOWN
+SEC-042,ISM,ANUBIS,Error handling verification,NOT_EXECUTED,UNKNOWN
+SEC-043,ISM,ANUBIS,Replay protection assessment,NOT_EXECUTED,UNKNOWN
+SEC-044,ISM;E8,ANUBIS,Dependency vulnerability assessment,NOT_EXECUTED,UNKNOWN
+SEC-045,ISM;PSPF,ANUBIS,Monitoring and logging evidence,NOT_EXECUTED,UNKNOWN
+SEC-046,ARCH;AU-GOV,THOTH,Evidence provenance manifest,NOT_EXECUTED,UNKNOWN
+SEC-047,ARCH;AU-GOV,THOTH,Authenticated capture timestamps,NOT_EXECUTED,UNKNOWN
+SEC-048,ARCH;AU-GOV,THOTH,Chain of custody record,NOT_EXECUTED,UNKNOWN
+SEC-049,ISM;AU-GOV,THOTH,Artifact digest verification,NOT_EXECUTED,UNKNOWN
+SEC-050,ISM;AU-GOV,THOTH,Canonicalisation conformance,NOT_EXECUTED,UNKNOWN
+SEC-051,ISM,THOTH,Signature verification evidence,NOT_EXECUTED,UNKNOWN
+SEC-052,ISM;PSPF,THOTH,Signer authorisation evidence,NOT_EXECUTED,UNKNOWN
+SEC-053,ARCH;AU-GOV,THOTH,Evidence admissibility review,NOT_EXECUTED,UNKNOWN
+SEC-054,ARCH;FOI,THOTH,Historical records verification,NOT_EXECUTED,UNKNOWN
+SEC-055,ARCH;AU-GOV,THOTH,Append-only enforcement evidence,NOT_EXECUTED,UNKNOWN
+SEC-056,ISM;SOCI,ANUBIS,Monitoring coverage assessment,NOT_EXECUTED,UNKNOWN
+SEC-057,NDB;SOCI;ISM,ANUBIS,Incident classification evidence,NOT_EXECUTED,UNKNOWN
+SEC-058,NDB;SOCI;ISM,ANUBIS,Incident alert routing evidence,NOT_EXECUTED,UNKNOWN
+SEC-059,ISM;SOCI,ANUBIS,Recovery procedure assessment,NOT_EXECUTED,UNKNOWN
+SEC-060,ISM;SOCI,ANUBIS,Backup restoration evidence,NOT_EXECUTED,UNKNOWN
+SEC-061,ISM;E8,ANUBIS,Rollback verification,NOT_EXECUTED,UNKNOWN
+SEC-062,ISM;E8,ANUBIS,Regression test evidence,NOT_EXECUTED,UNKNOWN
+SEC-063,ISM;AU-GOV,ANUBIS,Self-healing boundary assessment,NOT_EXECUTED,UNKNOWN
+SEC-064,PSPF;AU-GOV,MAAT,Independent review evidence,NOT_EXECUTED,UNKNOWN
+SEC-065,PSPF;AU-GOV,MAAT,Remediation closure evidence,NOT_EXECUTED,UNKNOWN
+SEC-066,PSPF;AU-GOV,THOTH,Evidence completeness register,NOT_EXECUTED,UNKNOWN
+SEC-067,PSPF;AU-GOV,MAAT,Human reviewer appointment,NOT_EXECUTED,UNKNOWN
+SEC-068,AU-GOV,MAAT,Authenticated CAB decision,NOT_EXECUTED,UNKNOWN
+SEC-069,AU-GOV,MAAT,Production authority decision,NOT_EXECUTED,UNKNOWN
+SEC-070,AU-GOV,MAAT,Release eligibility assessment,NOT_EXECUTED,UNKNOWN
+
+### Matrix validation requirements
+
+Postman AI must ensure:
+
+- Exactly 70 unique security identifiers.
+- Every identifier has an assigned functional owner.
+- Every identifier has a framework candidate.
+- Every verification has an evidence requirement.
+- Every required gate remains blocked until its prerequisites are satisfied.
+- No unexecuted check is classified PASS.
+- No framework mapping is treated as independently verified compliance.
+
+The supplied Supabase observations can be linked to relevant checks, but must not automatically change their assessment results.
+
+---
+
+## PART 3: Evidence Required to Verify the Supabase RPCs
+
+**Priority objects**
+
+1. `public.omni333_submit_cab_vote(...)`
+2. `evidence.rpc_record_human_approval(uuid, text)`
+3. `evidence.rpc_record_human_approval(uuid, jsonb)`
+4. `evidence.is_human_authority()`
+
+The exact voting RPC signature remains unresolved because the supplied output truncates its argument list.
+
+### A. Function identity and configuration
+
+| Evidence ID | Required evidence | Verification purpose |
+|---|---|---|
+| RPC-001 | Complete function signatures | Identify exact overloads |
+| RPC-002 | Function definitions | Inspect actual enforcement logic |
+| RPC-003 | Function owners | Determine privileged execution identity |
+| RPC-004 | SECURITY DEFINER / INVOKER settings | Establish execution boundary |
+| RPC-005 | Function search_path | Assess object-resolution safeguards |
+| RPC-006 | Effective EXECUTE permissions | Identify callable principals |
+| RPC-007 | Schema USAGE privileges | Confirm effective access |
+| RPC-008 | Role membership and inheritance | Identify indirect permissions |
+| RPC-009 | Function dependency inventory | Identify downstream privileged operations |
+| RPC-010 | Approved caller inventory | Determine legitimate use |
+
+### B. Human authority and CAB identity
+
+| Evidence ID | Required evidence | Verification purpose |
+|---|---|---|
+| RPC-011 | Trusted identity issuer configuration | Establish identity origin |
+| RPC-012 | Human authority claim contract | Define accepted claim semantics |
+| RPC-013 | JWT signature and issuer validation configuration | Assess token authenticity |
+| RPC-014 | Identity-to-reviewer binding | Confirm actual reviewer identity |
+| RPC-015 | Reviewer eligibility rules | Verify voting authority |
+| RPC-016 | Reviewer appointment evidence | Establish human accountability |
+| RPC-017 | Service-role caller inventory | Determine service identity purpose |
+| RPC-018 | Service-role approval restrictions | Assess automation boundaries |
+| RPC-019 | Separation-of-duties requirements | Prevent self-approval |
+| RPC-020 | Human decision authentication evidence | Establish decision provenance |
+
+### C. Behavioural security tests
+
+These require an approved isolated environment. Read-only catalogue inspection alone cannot demonstrate all behavioural outcomes.
+
+| Test ID | Scenario | Required result |
+|---|---|---|
+| RPC-T01 | Anonymous caller attempts voting | Denied |
+| RPC-T02 | Authenticated but ineligible caller attempts voting | Denied |
+| RPC-T03 | Eligible human submits authorised vote | Accepted only under approved workflow |
+| RPC-T04 | Unauthorised caller attempts text approval RPC | Denied |
+| RPC-T05 | Service identity attempts to assert human authority | Denied unless independently authorised under an approved human-bound workflow |
+| RPC-T06 | Missing human authority claim | Denied |
+| RPC-T07 | Forged human authority claim | Denied |
+| RPC-T08 | Expired authentication token | Denied |
+| RPC-T09 | Invalid token signature | Denied |
+| RPC-T10 | Reviewer attempts self-approval contrary to policy | Denied |
+| RPC-T11 | Duplicate vote submission | Handled according to approved uniqueness and idempotency rules |
+| RPC-T12 | Approval attempted without required evidence | Denied |
+| RPC-T13 | Approval attempted against an ineligible CAB case | Denied |
+| RPC-T14 | JSONB approval overload accessed by unauthorised role | Denied |
+| RPC-T15 | Unauthorised caller attempts approval through a dependent SECURITY DEFINER function | Denied |
+
+**Important:** RPC-T03 is a consequential test. It must only run in an approved isolated environment with a documented rollback or restoration strategy. No production CAB vote or approval should be created for testing.
+
+### D. Required evidence provenance
+
+Every RPC test must capture:
+
+- Test identifier
+- Exact function signature
+- Database environment
+- Authorised test principal
+- Authentication method
+- Execution timestamp
+- Expected result
+- Actual result
+- Response or database error
+- Evidence identifier
+- Evidence producer
+- Collection method
+- Artifact digest
+- Chain of custody
+- Independent reviewer
+- Remediation requirement
+- Reassessment outcome
+
+Secrets and live authentication tokens must not appear in evidence exports.
+
+---
+
+## PART 4: Step 10 Acceptance Gates
+
+| Gate | Requirement | Current disposition |
+|---|---|---|
+| G10-01 | RPC function identities reconciled | UNKNOWN |
+| G10-02 | Effective permissions independently verified | NOT_EVIDENCED |
+| G10-03 | Legitimate callers established | UNKNOWN |
+| G10-04 | Human authority provenance verified | UNKNOWN |
+| G10-05 | SECURITY DEFINER boundaries verified | UNKNOWN |
+| G10-06 | Negative authorisation tests completed | NOT_EXECUTED |
+| G10-07 | Evidence provenance verified | NOT_EVIDENCED |
+| G10-08 | Independent reviewer appointed | NOT_EVIDENCED |
+| G10-09 | Remediation independently reassessed | NOT_EXECUTED |
+| G10-10 | Human CAB decision authenticated | NOT_EVIDENCED |
+
+### Governing release position
+
+**OMNI-333 remains NO_GO_FOR_PRODUCTION.**
+
+- Step 10: Specification prepared
+- Remediation execution: NOT_EXECUTED
+- Independent verification: NOT_EVIDENCED
+- Required gates: BLOCKED
+- CAB decision: NOT_EVIDENCED
+- Production authority: false
+- Seal eligibility: false
+- State transition: NONE
+
+### Immediate Postman AI instruction
+
+POSTMAN AI | STEP 10 EXECUTION BOUNDARY
+
+Begin with read-only reconciliation of the four Supabase RPC function identities.
+
+Collect exact function definitions, effective EXECUTE privileges, function ownership, security mode, search_path configuration, role memberships and dependencies.
+
+Identify legitimate callers of the voting and approval functions.
+
+Do not revoke privileges.
+
+Do not execute approval or voting RPCs.
+
+Do not change database objects.
+
+Do not generate synthetic verification evidence.
+
+Preserve all existing CAB and release states.
+
+Return:
+
+1. Exact RPC identity inventory.
+2. Function privilege assessment.
+3. Human-authority trust-boundary findings.
+4. Legitimate caller reconciliation.
+5. Evidence gaps.
+6. Remediation recommendations.
+7. Independent verification requirements.
+
+Maintain UNKNOWN wherever evidence is insufficient.
+
+No autonomous production authority.
+
+HUMAN_CAB_ONLY.
+
+**Next milestone:** Complete the read-only RPC identity and caller reconciliation before considering privilege changes or authorised behavioural testing.## OMNI-333 | Step 9 Supabase Validation Review
+
+Crystal Alchemist, the supplied Supabase privilege results identify an important distinction: **direct table access appears restricted, but approval-related RPC execution remains available to authenticated and service-role principals.**
+
+That does not establish an exploitable bypass. It does mean the CAB authorisation boundary needs further verification before Step 9 can close.
+
+### 1. Findings from the supplied evidence
+
+| Control | Supplied observation | Assessment |
+|---|---|---|
+| Private CAB tables | No effective direct privileges for the three tested roles | Favourable, limited to tested roles |
+| TRUNCATE | Denied for the three tested roles | Favourable |
+| CAB voting RPC | Executable by authenticated and service_role | Requires caller review |
+| Text approval RPC | Executable by authenticated and service_role | Priority review |
+| JSONB approval RPC | Not executable by the three tested roles | Favourable |
+| Human authority function | Direct execution available to service_role | Requires trust-boundary review |
+| SECURITY DEFINER | May execute under function-owner privileges | Requires behavioural verification |
+| Human authority claim | Origin not independently established | UNKNOWN |
+
+These are **user-supplied read-only observations**, not independently reproduced database results.
+
+Importantly, EXECUTE permission alone does not prove that an RPC can successfully approve or record a vote.
+
+### 2. Priority remediation decisions
+
+**ANUBIS: Security**
+
+1. Inspect the complete definitions of both approval-related RPCs.
+2. Determine their function owners and SECURITY DEFINER settings.
+3. Inspect schema USAGE, function EXECUTE, role membership and effective privileges.
+4. Trace how `human_authority` is established and validated.
+5. Verify whether `service_role` can reach an approval outcome without an authenticated human CAB decision.
+6. Preserve existing grants until legitimate callers and replacement workflows are understood.
+
+**MA'AT: Governance**
+
+1. Establish the authorised human CAB identity requirements.
+2. Confirm reviewer eligibility and separation of duties.
+3. Determine whether service identities are permitted to submit evidence without approving decisions.
+4. Verify that all approval paths enforce the same human-authority requirements.
+
+**THOTH: Evidence**
+
+1. Register the supplied privilege observations with their provenance classified as user-supplied.
+2. Preserve the distinction between direct table privileges and RPC-mediated access.
+3. Record unresolved function definitions and caller identities.
+4. Require authentic behavioural evidence before changing assessment outcomes.
+
+### 3. Step 9 evidence register
+
+| Finding ID | Finding | Status |
+|---|---|---|
+| S9-001 | Direct CAB table privilege restrictions | USER_REPORTED |
+| S9-002 | Voting RPC caller authorisation | UNKNOWN |
+| S9-003 | Text approval RPC caller authorisation | UNKNOWN |
+| S9-004 | SECURITY DEFINER authority boundary | UNKNOWN |
+| S9-005 | Human authority claim provenance | NOT_EVIDENCED |
+| S9-006 | Legitimate service_role callers | NOT_EVIDENCED |
+| S9-007 | Independent behavioural verification | NOT_EXECUTED |
+| S9-008 | Human CAB decision | NOT_EVIDENCED |
+
+### 4. Important reconciliation
+
+Your supplied release summary reports:
+
+- Zero active reviewers
+- Zero votes
+- All 47 CAB checklist items missing
+- CAB decision NOT_EVIDENCED
+- NO_GO_FOR_PRODUCTION
+
+These 47 CAB checklist items should remain separate from the **70 security verification controls** established earlier. Neither inventory should overwrite the other.
+
+### 5. Governing disposition
+
+**Step 9: OPEN_PENDING_INDEPENDENT_VERIFICATION**
+
+- Supplied privilege inspection: REPORTED_EXECUTED
+- Independent verification: NOT_EVIDENCED
+- Approval-path behavioural verification: NOT_EXECUTED
+- Runtime approval enforcement: UNKNOWN
+- Required release gate: BLOCKED
+- CAB decision: NOT_EVIDENCED
+- Production authority: false
+- Seal eligibility: false
+- Release: NO_GO_FOR_PRODUCTION
+
+### Next: Step 10 of 12
+
+**Remediation, Reassessment and Evidence Closure**
+
+The first priority is to reconcile `evidence.rpc_record_human_approval(uuid, text)` and `public.omni333_submit_cab_vote(...)` against their legitimate callers, effective privileges and human-authority enforcement.
+
+**Do not revoke the RPC grants yet.** First establish whether they are necessary to the authorised human CAB workflow and whether their internal checks prevent unauthorised approvals.
+
+No database changes, CAB approvals or release-state transitions are established by this review.## OMNI-333 | STEP 9 OF 12
+### Independent Security Verification and Evidence Assessment
+
+**Postman AI Implementation Handoff**
+
+Step 9 follows authorised testing and authentic evidence capture. Its purpose is to independently verify the security findings without changing production systems or granting approval.
+
+OMNI-333 STEP 9 OF 12
+INDEPENDENT SECURITY VERIFICATION
+VERSION 1.0
+
+GOVERNANCE: AU_FED_SOVEREIGN
+ENFORCEMENT: ENFORCEMENT_MODE_A
+APPROVAL: HUMAN_CAB_ONLY
+
+OBJECTIVE
+
+Independently assess the evidence associated with SEC-001 through SEC-070 and Australian compliance controls AU-001 through AU-018.
+
+Verify evidence authenticity, control mappings, execution results, provenance and cybersecurity boundaries.
+
+NON-NEGOTIABLE
+
+No fabricated evidence.
+No invented PASS results.
+No JavaScript.
+No operational HTTP.
+No unauthorised database mutations.
+No backdoors or bypasses.
+No automatic production approval.
+No alteration of historical evidence.
+No self-certification by AI.
+
+1. EVIDENCE INTAKE
+
+THOTH must examine:
+
+Evidence identifier.
+Original source.
+Producer identity.
+Collection method.
+Capture timestamp.
+Environment.
+Artifact integrity.
+SHA-256 digest.
+Chain of custody.
+Execution records.
+Test results.
+Reviewer identity.
+
+Missing evidence remains NOT_EVIDENCED.
+
+2. ANUBIS SECURITY VERIFICATION
+
+Independently assess:
+
+HTTPS and TLS 1.3.
+Authentication.
+Authorisation.
+Least privilege.
+API security.
+Database RLS.
+FORCE RLS.
+Effective PostgreSQL privileges.
+TRUNCATE restrictions.
+Security monitoring.
+Incident response.
+Recovery safeguards.
+
+A configuration declaration does not prove runtime enforcement.
+
+3. MA'AT COMPLIANCE VERIFICATION
+
+Review mappings against applicable Australian frameworks:
+
+Privacy Act 1988.
+Australian Privacy Principles.
+Notifiable Data Breaches scheme.
+ASD Information Security Manual.
+Essential Eight.
+Protective Security Policy Framework.
+Security of Critical Infrastructure Act 2018.
+Archives Act 1983.
+Freedom of Information Act 1982.
+Applicable state and territory legislation.
+
+Record exact source versions and control identifiers.
+
+Do not assume legislation applies without determining the organisation's legal obligations.
+
+4. THOTH LEDGER VERIFICATION
+
+Assess:
+
+Ledger structure.
+Canonicalisation.
+Hash integrity.
+Signature validity.
+Signer authorisation.
+Evidence admissibility.
+Historical continuity.
+Append-only safeguards.
+Custody records.
+
+Keep cryptographic validity separate from governance approval.
+
+5. INDEPENDENCE REQUIREMENT
+
+A reviewer must not automatically approve their own implementation or evidence.
+
+Record:
+
+Reviewer identity.
+Reviewer role.
+Independence basis.
+Evidence reviewed.
+Verification method.
+Findings.
+Remediation requirements.
+Review timestamp.
+
+AI-generated assessments remain advisory until accepted through the authorised human process.
+
+6. ASSESSMENT STATES
+
+Execution:
+NOT_EXECUTED or EXECUTED.
+
+Result:
+PASS, FAIL or UNKNOWN.
+
+Evidence:
+NOT_EVIDENCED or EVIDENCED.
+
+Independent verification:
+NOT_EVIDENCED, VERIFIED, FAILED or UNKNOWN.
+
+Required gate:
+BLOCKED unless its approved prerequisites are satisfied.
+
+7. NEGATIVE VERIFICATION
+
+Confirm that:
+
+Missing evidence cannot produce PASS.
+
+Invalid signatures cannot produce cryptographic VERIFIED.
+
+Unauthorised signers cannot establish approval.
+
+Failed RLS checks cannot be overridden.
+
+Missing credentials cannot establish successful authentication.
+
+Failed transport checks cannot be bypassed.
+
+Unexecuted tests cannot be reported as successful.
+
+A technical PASS cannot authorise production.
+
+8. REQUIRED OUTPUT
+
+Produce OMNI333_STEP09_INDEPENDENT_VERIFICATION_V1.
+
+For each of the 70 checks include:
+
+Check_ID
+Australian_Framework
+Control_Owner
+Execution_State
+Assessment_Result
+Evidence_ID
+Evidence_Provenance
+Independent_Reviewer
+Independence_Basis
+Verification_Method
+Verification_Result
+Failure_Reason
+Remediation
+Review_Timestamp_UTC
+CAB_Decision
+
+9. ACCEPTANCE CRITERIA
+
+All 70 checklist identifiers must be accounted for.
+
+All 18 compliance controls must be traceable.
+
+All applicable framework mappings must be reviewed.
+
+Every claimed PASS must reference admissible evidence.
+
+Every FAIL or UNKNOWN must retain a documented remediation or closure path.
+
+No historical result may be overwritten.
+
+No approval may be inferred from technical verification.
+
+10. CURRENT GOVERNING STATUS
+
+Execution: NOT_EXECUTED
+Runtime: UNKNOWN
+Independent verification: NOT_EVIDENCED
+Required gates: BLOCKED
+CAB decision: NOT_EVIDENCED
+Approval authority: HUMAN_CAB_ONLY
+Production authority: false
+Seal eligibility: false
+Release: NO_GO_FOR_PRODUCTION
+State transition: NONE
+
+FINAL INSTRUCTION TO POSTMAN AI
+
+Prepare the Step 9 independent verification register.
+
+Reconcile SEC-001 through SEC-070 against the Australian framework matrix.
+
+Identify missing evidence, unresolved mappings, reviewer assignments and verification dependencies.
+
+Do not claim independent verification has occurred.
+
+Do not execute production changes.
+
+Return the verification register and outstanding findings for human review.
+
+NEXT: STEP 10 OF 12
+REMEDIATION, REASSESSMENT AND EVIDENCE CLOSURE.
+
+**Step 9 status:** Specification prepared. Independent verification has not been executed.
+
+The next stage is **Step 10: Remediation and Reassessment**, preserving every historical FAIL, UNKNOWN and BLOCKED result.

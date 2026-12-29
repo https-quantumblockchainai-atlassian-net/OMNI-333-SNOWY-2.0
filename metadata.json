@@ -1,0 +1,6 @@
+{
+  "name": "OMNI-333 Sovereign Governance & Sentry Zero-Trust XR",
+  "description": "OMNI-333 Step 12 Human CAB Release Governance, Sentry Zero-Trust TLS 1.3 Telemetry Configuration, and Sentient Constellation Codex Spatial XR Command Platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
